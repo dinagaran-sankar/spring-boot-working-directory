@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: practice
+  datasource:
+    primary:
+      url: jdbc:mysql://localhost:3390/rider
+      username: root
+      password: root
+      driver-class-name: com.mysql.cj.jdbc.Driver
+    secondary:
+      url: jdbc:h2:mem:testdb
+      username: sa
+      password: ''
+      driver-class-name: org.h2.Driver
+  jpa:
+    primary:
+      database-platform: org.hibernate.dialect.MySQL8Dialect
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+    secondary:
+      database-platform: org.hibernate.dialect.H2Dialect
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+
+  h2:
+    console:
+      enabled: true
+server:
+  port: 8080
+
+
+
+#db Schema
+
